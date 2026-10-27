@@ -6,7 +6,7 @@ Toegankelijkheid is een website die iedereen kan gebruiken, ook mensen met een b
 - Wat je ziet, moet je horen.
 - Maak de website handig voor gebruikers.
 
-Vraag jezelf al of het toevoegen van `aria-label` echt nodig is.
+Vraag jezelf af of het toevoegen van `aria-label` echt nodig is.
 
 
 ***
