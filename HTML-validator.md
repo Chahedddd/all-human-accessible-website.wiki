@@ -40,5 +40,4 @@ From line 382, column 21; to line 382, column 62
 Error: End tag section seen, but there were open elements.
 
 From line 430, column 9; to line 430, column 18
-
-↩↩        </section>↩↩    
+ 
